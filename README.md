@@ -8,11 +8,11 @@
 </p>
 
 <p align="center">
-  <a href="https://quadever-launcher.onrender.com/flasher?app=1786419813977" target="_blank">
+  <a href="https://quadever-launcher.vercel.app/flasher?app=1786419813977" target="_blank">
     <img src="https://img.shields.io/badge/🚀%20FLASH%20NOW%20IN%20BROWSER-WEB%20FLASHER-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" height="42" alt="Direct Web Flash"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://quadever-launcher.onrender.com/apps/1786419813977" target="_blank">
+  <a href="https://quadever-launcher.vercel.app/apps/1786419813977" target="_blank">
     <img src="https://img.shields.io/badge/📥%20DOWNLOAD%20.BIN%20FIRMWARE-DIRECT%20DOWNLOAD-007ACC?style=for-the-badge&logo=espressif&logoColor=white" height="42" alt="Download BIN"/>
   </a>
 </p>
@@ -97,7 +97,7 @@ CYD ESP Flasher utilizes the host **CYD-2432S028R** hardware pins to communicate
 
 | 🚀 Web Browser Flasher | 📥 Firmware Download |
 | :---: | :---: |
-| <a href="https://quadever-launcher.onrender.com/flasher?app=1786419813977" target="_blank"><img src="https://img.shields.io/badge/FLASH_NOW-WEB_FLASHER-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" height="40" alt="Flash in Browser"/></a> | <a href="https://quadever-launcher.onrender.com/apps/1786419813977" target="_blank"><img src="https://img.shields.io/badge/DOWNLOAD-CYD__ESP__FLASHER.BIN-007ACC?style=for-the-badge&logo=espressif&logoColor=white" height="40" alt="Download BIN"/></a> |
+| <a href="https://quadever-launcher.vercel.app/flasher?app=1786419813977" target="_blank"><img src="https://img.shields.io/badge/FLASH_NOW-WEB_FLASHER-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" height="40" alt="Flash in Browser"/></a> | <a href="https://quadever-launcher.vercel.app/apps/1786419813977" target="_blank"><img src="https://img.shields.io/badge/DOWNLOAD-CYD__ESP__FLASHER.BIN-007ACC?style=for-the-badge&logo=espressif&logoColor=white" height="40" alt="Download BIN"/></a> |
 | *Flash directly to CYD via Web Serial* | *Download `.bin` file for SD Card OTA Launcher* |
 
 </div>
